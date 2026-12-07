@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CYBER SNAKE PRO</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>CYBER SNAKE</h1>
+    <p class="subtitle">ULTIMATE GAMING CHALLENGE</p>
+
+    <div class="stats">
+        <div>SCORE <span id="score">0</span></div>
+        <div>LEVEL <span id="level">1</span></div>
+        <div>BEST <span id="best">0</span></div>
+    </div>
+
+    <div class="game-box">
+        <canvas id="game" width="600" height="600"></canvas>
+
+        <div class="overlay" id="overlay">
+            <h2 id="message">CYBER SNAKE</h2>
+            <p id="description">ARE YOU READY?</p>
+            <button id="startBtn">START GAME</button>
+        </div>
+    </div>
+
+    <div class="buttons">
+        <button id="pauseBtn">PAUSE</button>
+        <button id="restartBtn">RESTART</button>
+    </div>
+
+    <div class="mobile-controls">
+        <button data-dir="up">▲</button>
+        <div>
+            <button data-dir="left">◀</button>
+            <button data-dir="down">▼</button>
+            <button data-dir="right">▶</button>
+        </div>
+    </div>
+
+    <p class="instructions">
+        USE ARROW KEYS OR WASD TO MOVE<br>
+        COLLECT FOOD • AVOID OBSTACLES • SURVIVE
+    </p>
+</div>
+
+<script src="index.js"></script>
+</body>
+</html>
